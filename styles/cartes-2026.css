@@ -193,7 +193,7 @@ body.c7cc-antarctique2026 .chat-message .message-content .dice-roll .dice-total 
 }
 body.c7cc-antarctique2026 .chat-message .message-content .dice-roll .dice-total.critical {
   background-size: 200% 100% !important;
-  animation: c7cc-aurora 6s ease-in-out infinite alternate;
+  animation: c7cc-aurora 6s ease-in-out 2 alternate;
 }
 body.c7cc-antarctique2026 .chat-message .message-content .dice-roll .dice-total.failure,
 body.c7cc-antarctique2026 .chat-message .message-content .dice-roll .dice-total.fumble {
