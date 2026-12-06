@@ -445,7 +445,7 @@ body.c7cc-newyork .chat-message .message-content .dice-roll .dice-total.critical
   color: #ffe9b0 !important;
   text-shadow: 0 0 8px #ffd479;
   line-height: 26px;
-  animation: c7cc-marquee 1.2s steps(2) infinite;
+  animation: c7cc-marquee 1.2s steps(2) 4;
 }
 body.c7cc-newyork .chat-message .message-content .dice-roll .dice-formula.critical {
   color: #ffd479 !important;
